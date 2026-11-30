@@ -1,3 +1,6 @@
+<img width="1981" height="1368" alt="image" src="https://github.com/user-attachments/assets/26996a91-4c24-469a-b7a8-518e0301e71d" />
+
+
 # Hivertyle
 
 Thème CSS personnalisé pour Discord, conçu pour les clients compatibles avec les thèmes Vencord/Equicord. La compatibilité avec Lightcord dépend de son système de chargement des thèmes.
