@@ -2,14 +2,6 @@
 
 Thème CSS personnalisé pour Discord, conçu pour les clients compatibles avec les thèmes Vencord/Equicord. La compatibilité avec Lightcord dépend de son système de chargement des thèmes.
 
-## Fonctionnalités
-
-- Coins carrés pour de nombreux éléments : salons, messages, panneaux, badges de serveur, aperçus de fichiers et boutons de la zone de saisie.
-- Contour de l’avatar coloré selon le statut en ligne, absent, occupé ou en streaming.
-- Personnalisation des profils, des bulles de statut et des boutons d’action.
-- Masquage de certains éléments décoratifs et du bouton « Send a Gift » dans la zone de saisie.
-- Suppression de l’anneau d’appel sortant autour de l’avatar.
-
 ## Installation
 
 1. Place `hiver-felix-core.theme.css` dans le dossier de thèmes CSS de ton client.
