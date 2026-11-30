@@ -1,831 +1,439 @@
+/* ---------- Espacements ---------- */
 .tree_5dqHTG {
-    margin-top: 10px !important;
-    gap: 2em !important;
+  margin-top: 10px !important;
+  gap: 2em !important;
 }
 
 .stack_TWWX0S {
-    gap: 1em !important;
+  gap: 1em !important;
 }
 
+/* ---------- Variables (inchangées) ---------- */
 :root {
-    --folder-icon-color: #e282ba;
-    --folder-hover-color: #1b1b1b;
-    --discord-logo-color: #ffffff;
-    --discord-logo-background-color: var(--background-secondary, #e282ba);
-    --discord-logo-background-hover-color: #6b475c;
-    --selected-chat-outline-color: #e282ba;
-    --chat-input-outline-color: var(--selected-chat-outline-color);
-    --profile-avatar-outline-color: #e282ba;
-    --profile-avatar-outline-outside-opacity: 100%;
-    --profile-avatar-outline-inside-opacity: 40%;
-    --profile-avatar-outline-profile-outside-size: 1.5px;
-    --profile-avatar-outline-profile-inside-size: 3.5px;
-    --profile-avatar-outline-popout-outside-size: 1.5px;
-    --profile-avatar-outline-popout-inside-size: 4px;
-    --profile-status-online-color: #4fad76;
-    --profile-status-idle-color: #f0b232;
-    --profile-status-dnd-color: #be2e2e;
-    --profile-status-streaming-color: #593695;
-    --profile-status-offline-color: #33333375;
-    --nitro-profile-primary-color: #242429;
-    --nitro-profile-secondary-color: #242429;
-    --nitro-profile-body-color: #242429;
-    --nitro-profile-button-color: #5865f2;
-    --nitro-profile-text-color: #f2f3f5;
-    --profile-status-bubble-background-color: var(--nitro-profile-body-color);
-    --profile-status-bubble-text-color: var(--nitro-profile-text-color);
-    --profile-action-button-background-color: #323237;
-    --profile-action-button-icon-color: #fbfbfb;
-    --profile-action-button-hover-background-color: #5865f2;
-    --profile-action-button-hover-icon-color: #fbfbfb;
-    --favorite-icon-color: #e282ba;
-    --close-button-color: #e282ba;
-    
+  --folder-icon-color: #e282ba;
+  --folder-hover-color: #1b1b1b;
+
+  --discord-logo-color: #ffffff;
+  --discord-logo-background-color: var(--background-secondary, #e282ba);
+  --discord-logo-background-hover-color: #6b475c;
+
+  --selected-chat-outline-color: #e282ba;
+  --chat-input-outline-color: var(--selected-chat-outline-color);
+
+  --profile-avatar-outline-color: #e282ba;
+  --profile-avatar-outline-outside-opacity: 100%;
+  --profile-avatar-outline-inside-opacity: 40%;
+  --profile-avatar-outline-profile-outside-size: 1.5px;
+  --profile-avatar-outline-profile-inside-size: 3.5px;
+  --profile-avatar-outline-popout-outside-size: 1.5px;
+  --profile-avatar-outline-popout-inside-size: 4px;
+
+  --profile-status-online-color: #4fad76;
+  --profile-status-idle-color: #f0b232;
+  --profile-status-dnd-color: #be2e2e;
+  --profile-status-streaming-color: #593695;
+  --profile-status-offline-color: #33333375;
+
+  --nitro-profile-primary-color: #242429;
+  --nitro-profile-secondary-color: #242429;
+  --nitro-profile-body-color: #242429;
+  --nitro-profile-button-color: #5865f2;
+  --nitro-profile-text-color: #f2f3f5;
+
+  --profile-status-bubble-background-color: var(--nitro-profile-body-color);
+  --profile-status-bubble-text-color: var(--nitro-profile-text-color);
+
+  --profile-action-button-background-color: #323237;
+  --profile-action-button-icon-color: #fbfbfb;
+  --profile-action-button-hover-background-color: #5865f2;
+  --profile-action-button-hover-icon-color: #fbfbfb;
+
+  --favorite-icon-color: #e282ba;
+  --close-button-color: #e282ba;
 }
 
-
-
+/* ---------- Bouton Discord (accueil) ---------- */
 #app-mount [data-list-item-id="guildsnav___home"] svg,
 #app-mount [data-list-item-id="guildsnav___home"] svg path {
-    color: var(--discord-logo-color) !important;
-    fill: var(--discord-logo-color) !important;
+  color: var(--discord-logo-color) !important;
+  fill: var(--discord-logo-color) !important;
 }
 
 #app-mount [data-list-item-id="guildsnav___home"] [class*="childWrapper"] {
-    background-color: var(--discord-logo-background-color) !important;
+  background-color: var(--discord-logo-background-color) !important;
 }
 
 #app-mount [data-list-item-id="guildsnav___home"]:hover > div,
 #app-mount [data-list-item-id="guildsnav___home"]:hover [class*="childWrapper"] {
-    background: var(--discord-logo-background-hover-color) !important;
+  background: var(--discord-logo-background-hover-color) !important;
 }
 
-#app-mount .favoriteIcon_zln_tS,
-#app-mount .favoriteIcon_zln_tS svg,
-#app-mount .favoriteIcon_zln_tS path {
-    color: var(--favorite-icon-color) !important;
-    fill: var(--favorite-icon-color) !important;
+/* ---------- Favoris / fermer ---------- */
+#app-mount :is(.favoriteIcon_zln_tS, .favoriteIcon_zln_tS svg, .favoriteIcon_zln_tS path) {
+  color: var(--favorite-icon-color) !important;
+  fill: var(--favorite-icon-color) !important;
 }
 
-#app-mount .closeButton_zln_tS,
-#app-mount .closeButton_zln_tS svg,
-#app-mount .closeButton_zln_tS path {
-    color: var(--close-button-color) !important;
-    fill: var(--close-button-color) !important;
-}
-
-#app-mount .panels_pog62O,
-#app-mount .accountPopoutButtonWrapper_g6VwXp {
-    border-radius: 0 !important;
+#app-mount :is(.closeButton_zln_tS, .closeButton_zln_tS svg, .closeButton_zln_tS path) {
+  color: var(--close-button-color) !important;
+  fill: var(--close-button-color) !important;
 }
 
 #app-mount .vc-btn-base.vc-btn-primary.vc-btn-small.button_9U6LUN.buttonColor_9U6LUN {
-    margin-top: 0.5em !important;
-    border-radius: 0 !important;
+  margin-top: 0.5em !important;
+  border-radius: 0 !important;
 }
 
+/* ---------- Éléments masqués (une seule règle) ---------- */
+#app-mount :is(
+  .upperBadge_hqZPsU,
+  .wrapper__o8_Xq.overlay__o8_Xq,
+  [class*="avatarDecoration"],
+  [class*="profileEffect" i],
+  [class*="nameplate" i],
+  [class*="mobileIndicator"],
+  [class*="mobileIcon"],
+  [class*="folderPreview"]
+) {
+  display: none !important;
+}
+
+/* Pastille de statut dans les wrappers d'avatar */
+#app-mount .wrapper_XpIUHy :is(
+  [class*="status"]:not([class*="statusText"]):not([class*="statusMessage"]),
+  [class*="pointerEvents"],
+  .cursorDefault_XpIUHy,
+  .mask_XpIUHy circle,
+  .svg_XpIUHy circle
+) {
+  display: none !important;
+}
+
+/* ---------- Serveurs ---------- */
 #app-mount [class*="guilds"] svg:has(> foreignObject) > mask {
-    display: none !important;
+  display: none !important;
 }
 
-#app-mount [class*="guilds"] svg:has(> foreignObject) > foreignObject {
-    border-radius: 0 !important;
+#app-mount [class*="guilds"] svg > foreignObject {
+  border-radius: 0 !important;
 }
 
-#app-mount .upperBadge_hqZPsU {
-    border-radius: 0 !important;
-    display: none !important;
+/* ---------- Dossiers ---------- */
+#app-mount :is(
+  [class*="folderIconWrapper"],
+  [class*="folderButton"],
+  [class*="expandedFolderBackground"],
+  [class*="folderGroupBackground"]
+) {
+  border-radius: 0 !important;
 }
 
-#app-mount .body-xs/semibold_RAOoio .iconBadge_rwEpIL .iconBadge_lMvXrQ .base_lMvXrQ .baseShapeRound_lMvXrQ {
-    border-radius: 0 !important;
-}
-
-#app-mount [class*="folderIconWrapper"],
-#app-mount [class*="folderPreviewWrapper"],
-#app-mount [class*="folderButton"],
-#app-mount [class*="expandedFolderBackground"],
-#app-mount [class*="folderGroupBackground"] {
-    border-radius: 0 !important;
-}
-
-#app-mount [class*="folderPreview"] {
-    display: none !important;
-}
-
-#app-mount :is([class*="folderIconWrapper"], [class*="folderPreviewWrapper"], [class*="folderButtonInner"]):hover {
-    background: var(--folder-hover-color) !important;
+#app-mount :is([class*="folderIconWrapper"], [class*="folderButtonInner"]):hover {
+  background: var(--folder-hover-color) !important;
 }
 
 #app-mount :is([class*="folderButtonInner"], [data-dnd-name] [aria-expanded] foreignObject > div) {
-    position: relative;
+  position: relative;
 }
 
 #app-mount :is([class*="folderButtonInner"], [data-dnd-name] [aria-expanded] foreignObject > div)::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    width: 28px;
-    height: 28px;
-    margin: auto;
-    background-color: var(--folder-icon-color);
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M10 4H2v16h20V6H12l-2-2z'/%3E%3C/svg%3E") center / contain no-repeat;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M10 4H2v16h20V6H12l-2-2z'/%3E%3C/svg%3E") center / contain no-repeat;
-    pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 28px;
+  height: 28px;
+  margin: auto;
+  background-color: var(--folder-icon-color);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M10 4H2v16h20V6H12l-2-2z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M10 4H2v16h20V6H12l-2-2z'/%3E%3C/svg%3E") center / contain no-repeat;
+  pointer-events: none;
 }
 
 #app-mount :is([class*="folderButtonInner"], [data-dnd-name] [aria-expanded] foreignObject > div) > :is([class*="folderButtonContent"], [aria-hidden="true"]) {
-    visibility: hidden !important;
+  visibility: hidden !important;
 }
 
-#app-mount .wrapper__o8_Xq.overlay__o8_Xq {
-    display: none !important;
-}
-
-#app-mount:has([class*="privateChannels"]) :is(
-    [class*="chatContent"],
-    [class*="channelTextArea"],
-    [class*="messageContent"]:not([class*="repliedTextContent"])
-) {
-    border-radius: 0 !important;
-}
-
-#app-mount .interactive_nl_k3a.interactive_zln_tS.interactiveSelected_zln_tS.selected_nl_k3a,
-#app-mount .interactive_nl_k3a.interactive_zln_tS.interactiveSelected_zln_tS.selected_nl_k3a::before,
-#app-mount .interactive_nl_k3a.interactive_zln_tS.interactiveSelected_zln_tS.selected_nl_k3a::after {
-    border-radius: 0 !important;
-}
-
+/* ---------- Salon sélectionné / zone de saisie ---------- */
 #app-mount .interactive_nl_k3a.interactive_zln_tS.interactiveSelected_zln_tS.selected_nl_k3a {
-    outline: 1px solid var(--selected-chat-outline-color) !important;
-    outline-offset: -1px;
+  outline: 1px solid var(--selected-chat-outline-color) !important;
+  outline-offset: -1px;
 }
 
 #app-mount [class*="channelTextArea"] {
-    outline: 1px solid var(--chat-input-outline-color) !important;
-    outline-offset: -1px;
+  outline: 1px solid var(--chat-input-outline-color) !important;
+  outline-offset: -1px;
+  border-radius: 0 !important;
 }
 
-#app-mount .interactive_nl_k3a.interactive_zln_tS:hover,
-#app-mount .interactive_nl_k3a.interactive_zln_tS:hover::before,
-#app-mount .interactive_nl_k3a.interactive_zln_tS:hover::after {
-    border-radius: 0 !important;
+/* ---------- Barre latérale : coins carrés (seule règle large conservée) ---------- */
+#app-mount [class*="sidebar"] :is(a, button, [role="button"], [class*="interactive"]),
+#app-mount [class*="sidebar"] [class*="interactive"]::before,
+#app-mount [class*="sidebar"] [class*="interactive"]::after {
+  border-radius: 0 !important;
 }
 
+/* ---------- Avatars ---------- */
+#app-mount [class*="avatar" i] {
+  border-radius: 0 !important;
+}
+
+#app-mount [class*="avatar" i] :is(img, foreignObject) {
+  border-radius: 0 !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  clip-path: none !important;
+}
+
+/* ---------- Coins carrés : liste unique (classes exactes = rapide) ---------- */
 #app-mount :is(
-    .channel_zln_tS,
-    .link_zln_tS,
-    .wrapper_TNyK-N,
-    .link_TNyK-N,
-    .interactive_nl_k3a,
-    .layout_TBNqol,
-    .containerDefault,
-    .containerDragBefore,
-    .containerDragAfter,
-    .chatContent_z_gUBg,
-    .channelTextArea_z_gUBg,
-    .channelTextArea_SY_P2T,
-    .scrollableContainer_2x8-Qn,
-    .messageContent_2i8Bfm:not(.repliedTextContent_2i8Bfm),
-    .divider_SY_P2T .content_4TfzT5,
-    .newMessagesBar_j9Vvzj,
-    .embedWrapper_b7e1cb
-) {
-    border-radius: 0 !important;
-}
-
-#app-mount [class*="sidebar"] :is(
-    button,
-    a,
-    [role="button"],
-    [class*="button"],
-    [class*="link"],
-    [class*="interactive"],
-    [class*="selected"]
+  .channel_zln_tS, .link_zln_tS, .wrapper_TNyK-N, .link_TNyK-N,
+  .interactive_nl_k3a, .layout_TBNqol,
+  .chatContent_z_gUBg, .channelTextArea_z_gUBg, .channelTextArea_SY_P2T,
+  .channelTextArea_2x8-Qn, .scrollableContainer_2x8-Qn, .inlineContainer_2x8-Qn,
+  .messageContent_2i8Bfm:not(.repliedTextContent_2i8Bfm),
+  .divider_SY_P2T .content_4TfzT5, .newMessagesBar_j9Vvzj, .embedWrapper_b7e1cb,
+  .panels_pog62O, .accountPopoutButtonWrapper_g6VwXp,
+  .ping_4LJE6I, .largePing_4LJE6I,
+  .questCardContextMenuTrigger_-7KzVR, .wrapper_o3hXTo, .outer_ERB-Vv,
+  .interactive_ERB-Vv, .noBackground_ERB-Vv, .itemCard_-7KzVR,
+  .button_F7qvhY, .sm_F7qvhY, .secondary_F7qvhY, .hasText_F7qvhY, .fullWidth_F7qvhY,
+  .primaryButtonWrapper_vVEhpw, .item_zrUwGA, .addFriend_zrUwGA,
+  .item_6zZYhF, .selected_6zZYhF, .themed_6zZYhF,
+  .animatorTop_98D4cN, .translate_98D4cN, .didRender_98D4cN,
+  .container_TP1WMf, .popover_81IzEA,
+  .securedBanner_ymaupl, .card_qCN-Ri, .cardSuccess_qCN-Ri,
+  .childContainer_J1Adu_, .container_q6l9qz,
+  .overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU,
+  .outer_P1YEjQ, .inner_P1YEjQ, .user-profile-sidebar, .user-profile-sidebar-redesign,
+  .icon_qqAqr1, .icon_wt-YD5, .iconSizeMedium_qqAqr1, .iconActiveMedium_qqAqr1
 ),
-#app-mount [class*="sidebar"] :is(
-    button,
-    a,
-    [role="button"],
-    [class*="button"],
-    [class*="link"],
-    [class*="interactive"],
-    [class*="selected"]
-)::before,
-#app-mount [class*="sidebar"] :is(
-    button,
-    a,
-    [role="button"],
-    [class*="button"],
-    [class*="link"],
-    [class*="interactive"],
-    [class*="selected"]
-)::after {
-    border-radius: 0 !important;
-}
-
-#app-mount [class*="avatarDecoration"] {
-    display: none !important;
-}
-
 #app-mount :is(
-    [class*="profileEffect"],
-    [class*="ProfileEffect"],
-    [class*="nameplate"],
-    [class*="Nameplate"]
-) {
-    display: none !important;
+  .channel_zln_tS, .link_zln_tS, .wrapper_TNyK-N, .link_TNyK-N,
+  .interactive_nl_k3a, .layout_TBNqol,
+  .chatContent_z_gUBg, .channelTextArea_z_gUBg, .channelTextArea_SY_P2T,
+  .channelTextArea_2x8-Qn, .scrollableContainer_2x8-Qn, .inlineContainer_2x8-Qn,
+  .messageContent_2i8Bfm:not(.repliedTextContent_2i8Bfm),
+  .divider_SY_P2T .content_4TfzT5, .newMessagesBar_j9Vvzj, .embedWrapper_b7e1cb,
+  .panels_pog62O, .accountPopoutButtonWrapper_g6VwXp,
+  .ping_4LJE6I, .largePing_4LJE6I,
+  .questCardContextMenuTrigger_-7KzVR, .wrapper_o3hXTo, .outer_ERB-Vv,
+  .interactive_ERB-Vv, .noBackground_ERB-Vv, .itemCard_-7KzVR,
+  .button_F7qvhY, .sm_F7qvhY, .secondary_F7qvhY, .hasText_F7qvhY, .fullWidth_F7qvhY,
+  .primaryButtonWrapper_vVEhpw, .item_zrUwGA, .addFriend_zrUwGA,
+  .item_6zZYhF, .selected_6zZYhF, .themed_6zZYhF,
+  .animatorTop_98D4cN, .translate_98D4cN, .didRender_98D4cN,
+  .container_TP1WMf, .popover_81IzEA,
+  .securedBanner_ymaupl, .card_qCN-Ri, .cardSuccess_qCN-Ri,
+  .childContainer_J1Adu_, .container_q6l9qz,
+  .overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU,
+  .outer_P1YEjQ, .inner_P1YEjQ, .user-profile-sidebar, .user-profile-sidebar-redesign,
+  .icon_qqAqr1, .icon_wt-YD5, .iconSizeMedium_qqAqr1, .iconActiveMedium_qqAqr1
+)::before,
+#app-mount :is(
+  .channel_zln_tS, .link_zln_tS, .wrapper_TNyK-N, .link_TNyK-N,
+  .interactive_nl_k3a, .layout_TBNqol,
+  .chatContent_z_gUBg, .channelTextArea_z_gUBg, .channelTextArea_SY_P2T,
+  .channelTextArea_2x8-Qn, .scrollableContainer_2x8-Qn, .inlineContainer_2x8-Qn,
+  .messageContent_2i8Bfm:not(.repliedTextContent_2i8Bfm),
+  .divider_SY_P2T .content_4TfzT5, .newMessagesBar_j9Vvzj, .embedWrapper_b7e1cb,
+  .panels_pog62O, .accountPopoutButtonWrapper_g6VwXp,
+  .ping_4LJE6I, .largePing_4LJE6I,
+  .questCardContextMenuTrigger_-7KzVR, .wrapper_o3hXTo, .outer_ERB-Vv,
+  .interactive_ERB-Vv, .noBackground_ERB-Vv, .itemCard_-7KzVR,
+  .button_F7qvhY, .sm_F7qvhY, .secondary_F7qvhY, .hasText_F7qvhY, .fullWidth_F7qvhY,
+  .primaryButtonWrapper_vVEhpw, .item_zrUwGA, .addFriend_zrUwGA,
+  .item_6zZYhF, .selected_6zZYhF, .themed_6zZYhF,
+  .animatorTop_98D4cN, .translate_98D4cN, .didRender_98D4cN,
+  .container_TP1WMf, .popover_81IzEA,
+  .securedBanner_ymaupl, .card_qCN-Ri, .cardSuccess_qCN-Ri,
+  .childContainer_J1Adu_, .container_q6l9qz,
+  .overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU,
+  .outer_P1YEjQ, .inner_P1YEjQ, .user-profile-sidebar, .user-profile-sidebar-redesign,
+  .icon_qqAqr1, .icon_wt-YD5, .iconSizeMedium_qqAqr1, .iconActiveMedium_qqAqr1
+)::after {
+  border-radius: 0 !important;
 }
 
-#app-mount :is([class*="avatar"], [class*="Avatar"]) {
-    border-radius: 0 !important;
-}
-
-#app-mount :is([class*="avatar"], [class*="Avatar"]) img,
-#app-mount :is([class*="avatar"], [class*="Avatar"]) foreignObject {
-    border-radius: 0 !important;
-    -webkit-mask: none !important;
-    mask: none !important;
-    clip-path: none !important;
-}
-
-#app-mount [class*="avatar"] svg:has(> foreignObject) > mask,
-#app-mount svg:has(> foreignObject .avatar_TBNqol) > mask {
-    display: none !important;
-}
-
-#app-mount .border_NdapwK,
-#app-mount .border_NdapwK::before,
-#app-mount .border_NdapwK::after {
-    border-radius: 0 !important;
-    -webkit-mask: none !important;
-    mask: none !important;
-    clip-path: none !important;
-}
-
-#app-mount :is([class*="mobileIndicator"], [class*="mobileIcon"]) {
-    display: none !important;
-}
-
-#app-mount .ping_4LJE6I,
-#app-mount .largePing_4LJE6I {
-    border-radius: 0 !important;
-}
-
-#app-mount .wrapper_XpIUHy [class*="status"]:not([class*="statusText"]):not([class*="statusMessage"]) {
-    display: none !important;
-}
-
-#app-mount .wrapper_XpIUHy [class*="pointerEvents"] {
-    display: none !important;
-}
-
-#app-mount .wrapper_XpIUHy .cursorDefault_XpIUHy {
-    display: none !important;
-}
-
-#app-mount .wrapper_XpIUHy,
-#app-mount .wrapper_XpIUHy::before,
-#app-mount .wrapper_XpIUHy::after,
+/* ---------- Bannière / avatar de profil : coins + masques ---------- */
+#app-mount :is(
+  .border_NdapwK, .wrapper_XpIUHy, .header_S_xUx6, .fill_vNEdYY,
+  .banner_vNEdYY, .banner_s9bWOi, .banner_S_xUx6, .profileHeader_s3DB6Y,
+  .mask_XpIUHy, .svg_XpIUHy
+),
+#app-mount :is(
+  .border_NdapwK, .wrapper_XpIUHy, .header_S_xUx6, .fill_vNEdYY,
+  .banner_vNEdYY, .banner_s9bWOi, .banner_S_xUx6, .profileHeader_s3DB6Y,
+  .mask_XpIUHy, .svg_XpIUHy
+)::before,
+#app-mount :is(
+  .border_NdapwK, .wrapper_XpIUHy, .header_S_xUx6, .fill_vNEdYY,
+  .banner_vNEdYY, .banner_s9bWOi, .banner_S_xUx6, .profileHeader_s3DB6Y,
+  .mask_XpIUHy, .svg_XpIUHy
+)::after,
 #app-mount .avatarStack_XpIUHy::before,
-#app-mount .avatarStack_XpIUHy::after,
-#app-mount .header_S_xUx6,
-#app-mount .header_S_xUx6::before,
-#app-mount .header_S_xUx6::after,
-#app-mount .fill_vNEdYY,
-#app-mount .fill_vNEdYY::before,
-#app-mount .fill_vNEdYY::after,
-#app-mount .banner_vNEdYY,
-#app-mount .banner_vNEdYY::before,
-#app-mount .banner_vNEdYY::after,
-#app-mount .banner_s9bWOi,
-#app-mount .banner_s9bWOi::before,
-#app-mount .banner_s9bWOi::after,
-#app-mount .banner_S_xUx6,
-#app-mount .banner_S_xUx6::before,
-#app-mount .banner_S_xUx6::after,
-#app-mount .profileHeader_s3DB6Y,
-#app-mount .profileHeader_s3DB6Y::before,
-#app-mount .profileHeader_s3DB6Y::after {
-    border-radius: 0 !important;
-    -webkit-mask: none !important;
-    mask: none !important;
-    clip-path: none !important;
+#app-mount .avatarStack_XpIUHy::after {
+  border-radius: 0 !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  clip-path: none !important;
 }
 
-#app-mount .mask_XpIUHy,
-#app-mount .svg_XpIUHy {
-    border-radius: 0 !important;
-    -webkit-mask: none !important;
-    mask: none !important;
-    clip-path: none !important;
+/* ---------- Couleur du contour d'avatar selon le statut ----------
+   (si ça lag encore, supprime ce bloc jusqu'à la fin des 5 règles :has) */
+.wrapper_XpIUHy:has(rect[mask*="online"], foreignObject[mask*="mobile"]) {
+  --profile-avatar-outline-color: var(--profile-status-online-color);
 }
 
+.wrapper_XpIUHy:has(rect[mask*="idle"]) {
+  --profile-avatar-outline-color: var(--profile-status-idle-color);
+}
+
+.wrapper_XpIUHy:has(rect[mask*="dnd"]) {
+  --profile-avatar-outline-color: var(--profile-status-dnd-color);
+}
+
+.wrapper_XpIUHy:has(rect[mask*="streaming"]) {
+  --profile-avatar-outline-color: var(--profile-status-streaming-color);
+}
+
+.wrapper_XpIUHy:has(rect[mask*="offline"], rect[mask*="invisible"]) {
+  --profile-avatar-outline-color: var(--profile-status-offline-color);
+}
+
+/* Contour : profil */
 #app-mount :is(
-    .questCardContextMenuTrigger_-7KzVR,
-    .wrapper_o3hXTo,
-    .outer_ERB-Vv,
-    .interactive_ERB-Vv,
-    .noBackground_ERB-Vv
-),
-#app-mount :is(
-    .questCardContextMenuTrigger_-7KzVR,
-    .wrapper_o3hXTo,
-    .outer_ERB-Vv,
-    .interactive_ERB-Vv,
-    .noBackground_ERB-Vv
-)::before,
-#app-mount :is(
-    .questCardContextMenuTrigger_-7KzVR,
-    .wrapper_o3hXTo,
-    .outer_ERB-Vv,
-    .interactive_ERB-Vv,
-    .noBackground_ERB-Vv
-)::after {
-    border-radius: 0 !important;
-}
-
-#app-mount .itemCard_-7KzVR,
-#app-mount .itemCard_-7KzVR::before,
-#app-mount .itemCard_-7KzVR::after {
-    border-radius: 0 !important;
-}
-
-#app-mount :is(
-    .button_F7qvhY,
-    .sm_F7qvhY,
-    .secondary_F7qvhY,
-    .primaryButtonWrapper_vVEhpw,
-    .item_zrUwGA,
-    .item_6zZYhF,
-    .selected_6zZYhF,
-    .themed_6zZYhF,
-    .addFriend_zrUwGA,
-    .hasText_F7qvhY,
-    .fullWidth_F7qvhY,
-    .animatorTop_98D4cN,
-    .translate_98D4cN,
-    .didRender_98D4cN
-),
-#app-mount :is(
-    .button_F7qvhY,
-    .sm_F7qvhY,
-    .secondary_F7qvhY,
-    .primaryButtonWrapper_vVEhpw,
-    .item_zrUwGA,
-    .item_6zZYhF,
-    .selected_6zZYhF,
-    .themed_6zZYhF,
-    .addFriend_zrUwGA,
-    .hasText_F7qvhY,
-    .fullWidth_F7qvhY,
-    .animatorTop_98D4cN,
-    .translate_98D4cN,
-    .didRender_98D4cN
-)::before,
-#app-mount :is(
-    .button_F7qvhY,
-    .sm_F7qvhY,
-    .secondary_F7qvhY,
-    .primaryButtonWrapper_vVEhpw,
-    .item_zrUwGA,
-    .item_6zZYhF,
-    .selected_6zZYhF,
-    .themed_6zZYhF,
-    .addFriend_zrUwGA,
-    .hasText_F7qvhY,
-    .fullWidth_F7qvhY,
-    .animatorTop_98D4cN,
-    .translate_98D4cN,
-    .didRender_98D4cN
-)::after {
-    border-radius: 0 !important;
-}
-
-#app-mount :is(.container_TP1WMf, .popover_81IzEA),
-#app-mount :is(.container_TP1WMf, .popover_81IzEA)::before,
-#app-mount :is(.container_TP1WMf, .popover_81IzEA)::after {
-    border-radius: 0 !important;
-}
-
-#app-mount :is(.securedBanner_ymaupl, .card_qCN-Ri, .cardSuccess_qCN-Ri),
-#app-mount :is(.securedBanner_ymaupl, .card_qCN-Ri, .cardSuccess_qCN-Ri)::before,
-#app-mount :is(.securedBanner_ymaupl, .card_qCN-Ri, .cardSuccess_qCN-Ri)::after {
-    border-radius: 0 !important;
-}
-
-#app-mount .childContainer_J1Adu_,
-#app-mount .childContainer_J1Adu_::before,
-#app-mount .childContainer_J1Adu_::after {
-    border-radius: 0 !important;
-}
-
-#app-mount :is(.container_q6l9qz, .channelTextArea_2x8-Qn, .inlineContainer_2x8-Qn),
-#app-mount :is(.container_q6l9qz, .channelTextArea_2x8-Qn, .inlineContainer_2x8-Qn)::before,
-#app-mount :is(.container_q6l9qz, .channelTextArea_2x8-Qn, .inlineContainer_2x8-Qn)::after {
-    border-radius: 0 !important;
-}
-
-#app-mount :is(.overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU),
-#app-mount :is(.overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU)::before,
-#app-mount :is(.overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU)::after {
-    border-radius: 0 !important;
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userPopout"],
-    [class*="popover"],
-    [class*="profileHeader"],
-    [class*="profilePanel"],
-    [class*="userProfile"],
-    [class*="profileModal"],
-    .header_S_xUx6,
-    .header_NOlkhE
-) .wrapper_XpIUHy:has(rect[mask*="online"], foreignObject[mask*="mobile"]) {
-    --profile-avatar-outline-color: var(--profile-status-online-color);
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userPopout"],
-    [class*="popover"],
-    [class*="profileHeader"],
-    [class*="profilePanel"],
-    [class*="userProfile"],
-    [class*="profileModal"],
-    .header_S_xUx6,
-    .header_NOlkhE
-) .wrapper_XpIUHy:has(rect[mask*="idle"]) {
-    --profile-avatar-outline-color: var(--profile-status-idle-color);
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userPopout"],
-    [class*="popover"],
-    [class*="profileHeader"],
-    [class*="profilePanel"],
-    [class*="userProfile"],
-    [class*="profileModal"],
-    .header_S_xUx6,
-    .header_NOlkhE
-) .wrapper_XpIUHy:has(rect[mask*="dnd"]) {
-    --profile-avatar-outline-color: var(--profile-status-dnd-color);
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userPopout"],
-    [class*="popover"],
-    [class*="profileHeader"],
-    [class*="profilePanel"],
-    [class*="userProfile"],
-    [class*="profileModal"],
-    .header_S_xUx6,
-    .header_NOlkhE
-) .wrapper_XpIUHy:has(rect[mask*="streaming"]) {
-    --profile-avatar-outline-color: var(--profile-status-streaming-color);
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userPopout"],
-    [class*="popover"],
-    [class*="profileHeader"],
-    [class*="profilePanel"],
-    [class*="userProfile"],
-    [class*="profileModal"],
-    .header_S_xUx6,
-    .header_NOlkhE
-) .wrapper_XpIUHy:has(rect[mask*="offline"], rect[mask*="invisible"]) {
-    --profile-avatar-outline-color: var(--profile-status-offline-color);
-}
-
-#app-mount :is(
-    [class*="profileHeader"],
-    [class*="profilePanel"],
-    [class*="userProfile"],
-    [class*="profileModal"],
-    .header_S_xUx6,
-    .header_NOlkhE
+  [class*="profileHeader"], [class*="profilePanel"], [class*="userProfile"],
+  [class*="profileModal"], .header_S_xUx6, .header_NOlkhE
 ) .wrapper_XpIUHy {
-    border: 0 !important;
-    outline: none !important;
-    box-shadow: 0 0 0 var(--profile-avatar-outline-profile-outside-size) color-mix(in srgb, var(--profile-avatar-outline-color) var(--profile-avatar-outline-outside-opacity), transparent) !important;
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 var(--profile-avatar-outline-profile-outside-size) color-mix(in srgb, var(--profile-avatar-outline-color) var(--profile-avatar-outline-outside-opacity), transparent) !important;
 }
 
 #app-mount :is(
-    [class*="profileHeader"],
-    [class*="profilePanel"],
-    [class*="userProfile"],
-    [class*="profileModal"],
-    .header_S_xUx6,
-    .header_NOlkhE
+  [class*="profileHeader"], [class*="profilePanel"], [class*="userProfile"],
+  [class*="profileModal"], .header_S_xUx6, .header_NOlkhE
 ) .wrapper_XpIUHy img {
-    outline: var(--profile-avatar-outline-profile-inside-size) solid color-mix(in srgb, var(--profile-avatar-outline-color) var(--profile-avatar-outline-inside-opacity), transparent) !important;
-    outline-offset: calc(0px - var(--profile-avatar-outline-profile-inside-size)) !important;
+  outline: var(--profile-avatar-outline-profile-inside-size) solid color-mix(in srgb, var(--profile-avatar-outline-color) var(--profile-avatar-outline-inside-opacity), transparent) !important;
+  outline-offset: calc(0px - var(--profile-avatar-outline-profile-inside-size)) !important;
 }
 
+/* Contour : popout */
 #app-mount :is([class*="userPopout"], [class*="popover"]) .avatar_XpIUHy {
-    border: 0 !important;
-    outline: none !important;
-    box-shadow: 0 0 0 var(--profile-avatar-outline-popout-outside-size) color-mix(in srgb, var(--profile-avatar-outline-color) var(--profile-avatar-outline-outside-opacity), transparent) !important;
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 var(--profile-avatar-outline-popout-outside-size) color-mix(in srgb, var(--profile-avatar-outline-color) var(--profile-avatar-outline-outside-opacity), transparent) !important;
 }
 
 #app-mount :is([class*="userPopout"], [class*="popover"]) :is(.avatar_XpIUHy img, img.avatar_XpIUHy) {
-    outline: var(--profile-avatar-outline-popout-inside-size) solid color-mix(in srgb, var(--profile-avatar-outline-color) var(--profile-avatar-outline-inside-opacity), transparent) !important;
-    outline-offset: calc(0px - var(--profile-avatar-outline-popout-inside-size)) !important;
+  outline: var(--profile-avatar-outline-popout-inside-size) solid color-mix(in srgb, var(--profile-avatar-outline-color) var(--profile-avatar-outline-inside-opacity), transparent) !important;
+  outline-offset: calc(0px - var(--profile-avatar-outline-popout-inside-size)) !important;
 }
 
-#app-mount .wrapper_XpIUHy :is(.mask_XpIUHy, .svg_XpIUHy) circle {
-    display: none !important;
-}
-
+/* ---------- Thème de profil (remplace Nitro) ----------
+   Les variables sont posées sur les conteneurs et héritées par les
+   descendants : plus besoin de ":is(...) *" (très coûteux). */
 #app-mount :is(
-    [class~="outer_P1YEjQ"],
-    [class~="inner_P1YEjQ"],
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign
-),
-#app-mount :is(
-    [class~="outer_P1YEjQ"],
-    [class~="inner_P1YEjQ"],
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign
-)::before,
-#app-mount :is(
-    [class~="outer_P1YEjQ"],
-    [class~="inner_P1YEjQ"],
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign
-)::after {
-    border-radius: 0 !important;
-}
-
-#app-mount :is(
-    [class~="icon_qqAqr1"],
-    [class~="icon_wt-YD5"],
-    [class~="iconSizeMedium_qqAqr1"],
-    [class~="iconActiveMedium_qqAqr1"]
-),
-#app-mount :is(
-    [class~="icon_qqAqr1"],
-    [class~="icon_wt-YD5"],
-    [class~="iconSizeMedium_qqAqr1"],
-    [class~="iconActiveMedium_qqAqr1"]
-)::before,
-#app-mount :is(
-    [class~="icon_qqAqr1"],
-    [class~="icon_wt-YD5"],
-    [class~="iconSizeMedium_qqAqr1"],
-    [class~="iconActiveMedium_qqAqr1"]
-)::after {
-    border-radius: 0 !important;
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    .custom-theme-background,
-    [class*="user-profile"],
-    [class*="userPopout"],
-    [class*="popover"],
-    [class*="profileHeader"],
-    [class*="profilePanel"],
-    [class*="userProfile"],
-    [class*="profileModal"],
-    .header_S_xUx6,
-    .header_NOlkhE,
-    .profileHeader_s3DB6Y
-),
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    .custom-theme-background,
-    [class*="user-profile"],
-    [class*="userPopout"],
-    [class*="popover"],
-    [class*="profileHeader"],
-    [class*="profilePanel"],
-    [class*="userProfile"],
-    [class*="profileModal"],
-    .header_S_xUx6,
-    .header_NOlkhE,
-    .profileHeader_s3DB6Y
-) * {
-    --profile-gradient-primary-color: var(--nitro-profile-primary-color) !important;
-    --profile-gradient-secondary-color: var(--nitro-profile-secondary-color) !important;
-    --profile-gradient-overlay-color: transparent !important;
-    --profile-gradient-button-color: var(--nitro-profile-button-color) !important;
-    --profile-gradient-modal-background-color: var(--nitro-profile-body-color) !important;
-    --profile-body-background-color: var(--nitro-profile-body-color) !important;
-    --custom-theme-primary-color: var(--nitro-profile-primary-color) !important;
-    --custom-theme-secondary-color: var(--nitro-profile-secondary-color) !important;
-    --custom-theme-text-color-light: var(--nitro-profile-text-color) !important;
-    --custom-theme-text-color-dark: var(--nitro-profile-text-color) !important;
-    --text-strong: var(--nitro-profile-text-color) !important;
-    --text-default: var(--nitro-profile-text-color) !important;
-    --text-normal: var(--nitro-profile-text-color) !important;
-    --header-primary: var(--nitro-profile-text-color) !important;
-    --header-secondary: var(--nitro-profile-text-color) !important;
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) [class~="body-xs/medium_RAOoio"].defaultColor_HtJY5C {
-    color: #ffffff !important;
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="input_CJLDJI"],
-    [class~="multiline_CJLDJI"],
-    [class~="field_CJLDJI"]
+  .custom-theme-background, [class*="user-profile"], [class*="userProfile"],
+  [class*="userPopout"], [class*="popover"], [class*="profileHeader"],
+  [class*="profilePanel"], [class*="profileModal"], .header_S_xUx6, .header_NOlkhE
 ) {
-    color: #ffffff !important;
-    caret-color: #ffffff !important;
+  --profile-gradient-primary-color: var(--nitro-profile-primary-color) !important;
+  --profile-gradient-secondary-color: var(--nitro-profile-secondary-color) !important;
+  --profile-gradient-overlay-color: transparent !important;
+  --profile-gradient-button-color: var(--nitro-profile-button-color) !important;
+  --profile-gradient-modal-background-color: var(--nitro-profile-body-color) !important;
+  --profile-body-background-color: var(--nitro-profile-body-color) !important;
+  --custom-theme-primary-color: var(--nitro-profile-primary-color) !important;
+  --custom-theme-secondary-color: var(--nitro-profile-secondary-color) !important;
+  --custom-theme-text-color-light: var(--nitro-profile-text-color) !important;
+  --custom-theme-text-color-dark: var(--nitro-profile-text-color) !important;
+  --text-strong: var(--nitro-profile-text-color) !important;
+  --text-default: var(--nitro-profile-text-color) !important;
+  --text-normal: var(--nitro-profile-text-color) !important;
+  --header-primary: var(--nitro-profile-text-color) !important;
+  --header-secondary: var(--nitro-profile-text-color) !important;
 }
 
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="input_CJLDJI"],
-    [class~="multiline_CJLDJI"],
-    [class~="field_CJLDJI"]
-)::placeholder {
-    color: #ffffff !important;
-    opacity: 0.7;
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="badgesContainer_CTWncy"],
-    [class~="badges_Bu4Al8"]
+/* ---------- Textes blancs dans le panneau de profil ---------- */
+#app-mount :is([class*="user-profile"], [class*="userProfile"], [class*="profileModal"]) :is(
+  .body-xs\/medium_RAOoio.defaultColor_HtJY5C,
+  .input_CJLDJI, .multiline_CJLDJI, .field_CJLDJI,
+  .badgesContainer_CTWncy, .badges_Bu4Al8,
+  .lineClamp1_MMUIw6, .body-xs\/normal_RAOoio, .badgeLabel_CTWncy,
+  .tabBarItem_y4ZEM5, .item_6zZYhF
 ) {
-    color: #ffffff !important;
+  color: #ffffff !important;
 }
 
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="badgesContainer_CTWncy"],
-    [class~="badges_Bu4Al8"]
-) svg,
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="badgesContainer_CTWncy"],
-    [class~="badges_Bu4Al8"]
-) svg * {
-    color: #ffffff !important;
-    fill: #ffffff !important;
-    stroke: #ffffff !important;
+#app-mount :is([class*="user-profile"], [class*="userProfile"], [class*="profileModal"]) :is(.input_CJLDJI, .multiline_CJLDJI, .field_CJLDJI) {
+  caret-color: #ffffff !important;
 }
 
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="lineClamp1_MMUIw6"],
-    [class~="body-xs/normal_RAOoio"],
-    [class~="badgeLabel_CTWncy"]
+#app-mount :is([class*="user-profile"], [class*="userProfile"], [class*="profileModal"]) :is(.input_CJLDJI, .multiline_CJLDJI, .field_CJLDJI)::placeholder {
+  color: #ffffff !important;
+  opacity: 0.7;
+}
+
+#app-mount :is([class*="user-profile"], [class*="userProfile"], [class*="profileModal"]) :is(.badgesContainer_CTWncy, .badges_Bu4Al8) :is(svg, svg *) {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+/* ---------- Boutons d'action du profil ---------- */
+#app-mount :is([class*="user-profile"], [class*="userProfile"], [class*="profileModal"]) :is(
+  .bannerButton_C4gRrZ,
+  .button_F7qvhY:not(.hasText_F7qvhY):has(svg),
+  [role="button"]:has(.icon_qqAqr1)
 ) {
-    color: #ffffff !important;
+  background-color: var(--profile-action-button-background-color) !important;
+  color: var(--profile-action-button-icon-color) !important;
 }
 
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="tabBarItem_y4ZEM5"],
-    [class~="item_6zZYhF"]
-) {
-    color: #ffffff !important;
+#app-mount :is([class*="user-profile"], [class*="userProfile"], [class*="profileModal"]) :is(
+  .bannerButton_C4gRrZ,
+  .button_F7qvhY:not(.hasText_F7qvhY):has(svg),
+  [role="button"]:has(.icon_qqAqr1)
+) :is(svg, svg *) {
+  color: inherit !important;
+  fill: currentColor !important;
+  stroke: currentColor !important;
 }
 
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="bannerButton_C4gRrZ"],
-    .button_F7qvhY:not(.hasText_F7qvhY):has(svg),
-    [role="button"]:has([class~="icon_qqAqr1"])
-) {
-    background-color: var(--profile-action-button-background-color) !important;
-    color: var(--profile-action-button-icon-color) !important;
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="bannerButton_C4gRrZ"],
-    .button_F7qvhY:not(.hasText_F7qvhY):has(svg),
-    [role="button"]:has([class~="icon_qqAqr1"])
-) svg,
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="bannerButton_C4gRrZ"],
-    .button_F7qvhY:not(.hasText_F7qvhY):has(svg),
-    [role="button"]:has([class~="icon_qqAqr1"])
-) svg * {
-    color: inherit !important;
-    fill: currentColor !important;
-    stroke: currentColor !important;
-}
-
-#app-mount :is(
-    .user-profile-sidebar,
-    .user-profile-sidebar-redesign,
-    [class*="user-profile"],
-    [class*="userProfile"],
-    [class*="profileModal"]
-) :is(
-    [class~="bannerButton_C4gRrZ"],
-    .button_F7qvhY:not(.hasText_F7qvhY):has(svg),
-    [role="button"]:has([class~="icon_qqAqr1"])
+#app-mount :is([class*="user-profile"], [class*="userProfile"], [class*="profileModal"]) :is(
+  .bannerButton_C4gRrZ,
+  .button_F7qvhY:not(.hasText_F7qvhY):has(svg),
+  [role="button"]:has(.icon_qqAqr1)
 ):hover {
-    background-color: var(--profile-action-button-hover-background-color) !important;
-    color: var(--profile-action-button-hover-icon-color) !important;
+  background-color: var(--profile-action-button-hover-background-color) !important;
+  color: var(--profile-action-button-hover-icon-color) !important;
 }
 
-#app-mount [class~="outer_rmCN9_"],
-#app-mount [class~="outer_rmCN9_"]::before,
-#app-mount [class~="outer_rmCN9_"]::after,
-#app-mount [class~="outer_rmCN9_"] [class~="inner_rmCN9_"],
-#app-mount [class~="outer_rmCN9_"] [class~="inner_rmCN9_"]::before,
-#app-mount [class~="outer_rmCN9_"] [class~="inner_rmCN9_"]::after {
-    background: var(--profile-status-bubble-background-color) !important;
-    color: var(--profile-status-bubble-text-color) !important;
+/* ---------- Bulle de statut ---------- */
+#app-mount .outer_rmCN9_,
+#app-mount .outer_rmCN9_::before,
+#app-mount .outer_rmCN9_::after,
+#app-mount .outer_rmCN9_ .inner_rmCN9_,
+#app-mount .outer_rmCN9_ .inner_rmCN9_::before,
+#app-mount .outer_rmCN9_ .inner_rmCN9_::after {
+  background: var(--profile-status-bubble-background-color) !important;
+  color: var(--profile-status-bubble-text-color) !important;
 }
 
-#app-mount [class~="outer_rmCN9_"] [class~="statusText_rmCN9_"] {
-    color: var(--profile-status-bubble-text-color) !important;
+#app-mount .outer_rmCN9_ .statusText_rmCN9_ {
+  color: var(--profile-status-bubble-text-color) !important;
 }
 
-#app-mount [class~="outer_rmCN9_"] {
-    outline: none !important;
-    border: 0 !important;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+#app-mount .outer_rmCN9_ {
+  outline: none !important;
+  border: 0 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
 }
 
-#app-mount [class~="outer_rmCN9_"]::before,
-#app-mount [class~="outer_rmCN9_"]::after {
-    outline: none !important;
-    border: 0 !important;
-    box-shadow: none !important;
+#app-mount .outer_rmCN9_::before,
+#app-mount .outer_rmCN9_::after {
+  outline: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
 }
