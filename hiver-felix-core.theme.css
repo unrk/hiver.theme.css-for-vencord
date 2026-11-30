@@ -105,12 +105,12 @@
   .primaryButtonWrapper_vVEhpw, .item_zrUwGA, .addFriend_zrUwGA,
   .item_6zZYhF, .selected_6zZYhF, .themed_6zZYhF,
   .animatorTop_98D4cN, .translate_98D4cN, .didRender_98D4cN,
-  .container_TP1WMf, .popover_81IzEA,
+  .container_TP1WMf, .popover_81IzEA, .expression-picker-chat-input-button,
   .securedBanner_ymaupl, .card_qCN-Ri, .cardSuccess_qCN-Ri,
-  .childContainer_J1Adu_, .container_q6l9qz,
-  .overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU,
-  .outer_P1YEjQ, .inner_P1YEjQ, .user-profile-sidebar, .user-profile-sidebar-redesign,
-  .icon_qqAqr1, .icon_wt-YD5, .iconSizeMedium_qqAqr1, .iconActiveMedium_qqAqr1
+  .childContainer_J1Adu_, .container_q6l9qz, .embedFull_XyW1ZT,
+  .overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU, .card_rh88Fa, .guildTagPill_C2XpHA,
+  .outer_P1YEjQ, .inner_P1YEjQ, .user-profile-sidebar, .user-profile-sidebar-redesign, .container_IqWmhA,
+  .icon_qqAqr1, .icon_wt-YD5, .iconSizeMedium_qqAqr1, .iconActiveMedium_qqAqr1, .row_wt-YD5, .row__Bgzj0, .container_CJLDJI
 ),
 #app-mount :is(
   .channel_zln_tS, .link_zln_tS, .wrapper_TNyK-N, .link_TNyK-N,
@@ -127,11 +127,12 @@
   .primaryButtonWrapper_vVEhpw, .item_zrUwGA, .addFriend_zrUwGA,
   .item_6zZYhF, .selected_6zZYhF, .themed_6zZYhF,
   .animatorTop_98D4cN, .translate_98D4cN, .didRender_98D4cN,
-  .container_TP1WMf, .popover_81IzEA,
+  .container_TP1WMf, .popover_81IzEA, .expression-picker-chat-input-button,
   .securedBanner_ymaupl, .card_qCN-Ri, .cardSuccess_qCN-Ri,
-  .childContainer_J1Adu_, .container_q6l9qz,
-  .overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU,
+  .childContainer_J1Adu_, .container_q6l9qz, .embedFull_XyW1ZT,
+  .overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU, .card_rh88Fa, .guildTagPill_C2XpHA,
   .outer_P1YEjQ, .inner_P1YEjQ, .user-profile-sidebar, .user-profile-sidebar-redesign,
+  .row_wt-YD5, .row__Bgzj0, .container_CJLDJI, .container_IqWmhA,
   .icon_qqAqr1, .icon_wt-YD5, .iconSizeMedium_qqAqr1, .iconActiveMedium_qqAqr1
 )::before,
 #app-mount :is(
@@ -142,18 +143,19 @@
   .messageContent_2i8Bfm:not(.repliedTextContent_2i8Bfm),
   .divider_SY_P2T .content_4TfzT5, .newMessagesBar_j9Vvzj, .embedWrapper_b7e1cb,
   .panels_pog62O, .accountPopoutButtonWrapper_g6VwXp,
-  .ping_4LJE6I, .largePing_4LJE6I,
+  .ping_4LJE6I, .largePing_4LJE6I, 
   .questCardContextMenuTrigger_-7KzVR, .wrapper_o3hXTo, .outer_ERB-Vv,
   .interactive_ERB-Vv, .noBackground_ERB-Vv, .itemCard_-7KzVR,
   .button_F7qvhY, .sm_F7qvhY, .secondary_F7qvhY, .hasText_F7qvhY, .fullWidth_F7qvhY,
   .primaryButtonWrapper_vVEhpw, .item_zrUwGA, .addFriend_zrUwGA,
   .item_6zZYhF, .selected_6zZYhF, .themed_6zZYhF,
   .animatorTop_98D4cN, .translate_98D4cN, .didRender_98D4cN,
-  .container_TP1WMf, .popover_81IzEA,
+  .container_TP1WMf, .popover_81IzEA, .expression-picker-chat-input-button,
   .securedBanner_ymaupl, .card_qCN-Ri, .cardSuccess_qCN-Ri,
-  .childContainer_J1Adu_, .container_q6l9qz,
-  .overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU,
+  .childContainer_J1Adu_, .container_q6l9qz, .embedFull_XyW1ZT,
+  .overlay_P1YEjQ, .card_Bu4Al8, .card_M2WrKU, .card_rh88Fa, .guildTagPill_C2XpHA,
   .outer_P1YEjQ, .inner_P1YEjQ, .user-profile-sidebar, .user-profile-sidebar-redesign,
+  .row_wt-YD5, .row__Bgzj0, .container_IqWmhA, .container_CJLDJI,
   .icon_qqAqr1, .icon_wt-YD5, .iconSizeMedium_qqAqr1, .iconActiveMedium_qqAqr1
 )::after {
   border-radius: 0 !important;
@@ -465,4 +467,62 @@
 ):hover {
   background-color: var(--profile-action-button-hover-background-color) !important;
   color: var(--profile-action-button-hover-icon-color) !important;
+}
+
+/* ===== Aperçus de code et fichiers texte carrés ===== */
+#app-mount :is(.container_BOOBu-, .textContainer_BOOBu-, .codeView_BOOBu-, pre) {
+  border-radius: 0 !important;
+}
+
+/* ===== Footer d’aperçu de fichier carré ===== */
+#app-mount .footer_BOOBu- {
+  border-radius: 0 !important;
+}
+
+/* ===== Aperçus de code et fichiers texte carrés ===== */
+#app-mount :is(
+  .container_BOOBu-,
+  .textContainer_BOOBu-,
+  .codeView_BOOBu-,
+  .codeContainer_ku1OHH,
+  .codeContainer_ku1OHH > code
+) {
+  border-radius: 0 !important;
+}
+
+/* ===== Anneau d’avatar sans animation pendant un appel sortant ===== */
+#app-mount .ringingOutgoing_NdapwK .border_NdapwK,
+#app-mount .ringingOutgoing_NdapwK .border_NdapwK::before,
+#app-mount .ringingOutgoing_NdapwK .border_NdapwK::after {
+  animation: none !important;
+}
+
+/* ===== Masquer l’anneau d’appel sortant — remplace le bloc précédent ===== */
+#app-mount .ringingOutgoing_NdapwK .border_NdapwK {
+  display: none !important;
+}
+
+/* ===== Masquer les pseudo-éléments de l’anneau d’appel ===== */
+#app-mount .wrapper_NdapwK.ringingOutgoing_NdapwK::before,
+#app-mount .wrapper_NdapwK.ringingOutgoing_NdapwK::after,
+#app-mount .ringingOutgoing_NdapwK .callAvatarMaskContainer_NdapwK::before,
+#app-mount .ringingOutgoing_NdapwK .callAvatarMaskContainer_NdapwK::after,
+#app-mount .ringingOutgoing_NdapwK .border_NdapwK::before,
+#app-mount .ringingOutgoing_NdapwK .border_NdapwK::after {
+  display: none !important;
+}
+
+/* ===== Boutons du chat carrés ===== */
+#app-mount :is(
+  .buttonContainer_2x8-Qn,
+  .button_2x8-Qn,
+  .stickerButton_2x8-Qn,
+  .button_hfM7yP
+) {
+  border-radius: 0 !important;
+}
+
+/* ===== Masquer le bouton Send a Gift ===== */
+#app-mount .button_2x8-Qn.button_hfM7yP[aria-label="Send a gift"] {
+  display: none !important;
 }
