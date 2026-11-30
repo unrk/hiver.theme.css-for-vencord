@@ -1,3 +1,13 @@
+/**
+ * @name Hivertyle
+ * @author hiver420420420
+ * @version 1.0.0
+ * @description Thank you for choosing Hivertyle theme
+ * @source https://github.com/unrk/hiver.theme.css-for-vencord
+ * @authorId 1191164241642795079
+ * @invite S8CZpwYA3K
+*/
+
 /* ---------- Espacements ---------- */
 .tree_5dqHTG {
   margin-top: 10px !important;
@@ -52,22 +62,6 @@
   --close-button-color: #e282ba;
 }
 
-/* ---------- Bouton Discord (accueil) ---------- */
-#app-mount [data-list-item-id="guildsnav___home"] svg,
-#app-mount [data-list-item-id="guildsnav___home"] svg path {
-  color: var(--discord-logo-color) !important;
-  fill: var(--discord-logo-color) !important;
-}
-
-#app-mount [data-list-item-id="guildsnav___home"] [class*="childWrapper"] {
-  background-color: var(--discord-logo-background-color) !important;
-}
-
-#app-mount [data-list-item-id="guildsnav___home"]:hover > div,
-#app-mount [data-list-item-id="guildsnav___home"]:hover [class*="childWrapper"] {
-  background: var(--discord-logo-background-hover-color) !important;
-}
-
 /* ---------- Favoris / fermer ---------- */
 #app-mount :is(.favoriteIcon_zln_tS, .favoriteIcon_zln_tS svg, .favoriteIcon_zln_tS path) {
   color: var(--favorite-icon-color) !important;
@@ -84,104 +78,15 @@
   border-radius: 0 !important;
 }
 
-/* ---------- Éléments masqués (une seule règle) ---------- */
-#app-mount :is(
-  .upperBadge_hqZPsU,
-  .wrapper__o8_Xq.overlay__o8_Xq,
-  [class*="avatarDecoration"],
-  [class*="profileEffect" i],
-  [class*="nameplate" i],
-  [class*="mobileIndicator"],
-  [class*="mobileIcon"],
-  [class*="folderPreview"]
-) {
+/* ---------- Masquages (classes exactes) ---------- */
+#app-mount :is(.upperBadge_hqZPsU, .wrapper__o8_Xq.overlay__o8_Xq) {
   display: none !important;
-}
-
-/* Pastille de statut dans les wrappers d'avatar */
-#app-mount .wrapper_XpIUHy :is(
-  [class*="status"]:not([class*="statusText"]):not([class*="statusMessage"]),
-  [class*="pointerEvents"],
-  .cursorDefault_XpIUHy,
-  .mask_XpIUHy circle,
-  .svg_XpIUHy circle
-) {
-  display: none !important;
-}
-
-/* ---------- Serveurs ---------- */
-#app-mount [class*="guilds"] svg:has(> foreignObject) > mask {
-  display: none !important;
-}
-
-#app-mount [class*="guilds"] svg > foreignObject {
-  border-radius: 0 !important;
-}
-
-/* ---------- Dossiers ---------- */
-#app-mount :is(
-  [class*="folderIconWrapper"],
-  [class*="folderButton"],
-  [class*="expandedFolderBackground"],
-  [class*="folderGroupBackground"]
-) {
-  border-radius: 0 !important;
-}
-
-#app-mount :is([class*="folderIconWrapper"], [class*="folderButtonInner"]):hover {
-  background: var(--folder-hover-color) !important;
-}
-
-#app-mount :is([class*="folderButtonInner"], [data-dnd-name] [aria-expanded] foreignObject > div) {
-  position: relative;
-}
-
-#app-mount :is([class*="folderButtonInner"], [data-dnd-name] [aria-expanded] foreignObject > div)::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  width: 28px;
-  height: 28px;
-  margin: auto;
-  background-color: var(--folder-icon-color);
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M10 4H2v16h20V6H12l-2-2z'/%3E%3C/svg%3E") center / contain no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M10 4H2v16h20V6H12l-2-2z'/%3E%3C/svg%3E") center / contain no-repeat;
-  pointer-events: none;
-}
-
-#app-mount :is([class*="folderButtonInner"], [data-dnd-name] [aria-expanded] foreignObject > div) > :is([class*="folderButtonContent"], [aria-hidden="true"]) {
-  visibility: hidden !important;
 }
 
 /* ---------- Salon sélectionné / zone de saisie ---------- */
 #app-mount .interactive_nl_k3a.interactive_zln_tS.interactiveSelected_zln_tS.selected_nl_k3a {
   outline: 1px solid var(--selected-chat-outline-color) !important;
   outline-offset: -1px;
-}
-
-#app-mount [class*="channelTextArea"] {
-  outline: 1px solid var(--chat-input-outline-color) !important;
-  outline-offset: -1px;
-  border-radius: 0 !important;
-}
-
-/* ---------- Barre latérale : coins carrés (seule règle large conservée) ---------- */
-#app-mount [class*="sidebar"] :is(a, button, [role="button"], [class*="interactive"]),
-#app-mount [class*="sidebar"] [class*="interactive"]::before,
-#app-mount [class*="sidebar"] [class*="interactive"]::after {
-  border-radius: 0 !important;
-}
-
-/* ---------- Avatars ---------- */
-#app-mount [class*="avatar" i] {
-  border-radius: 0 !important;
-}
-
-#app-mount [class*="avatar" i] :is(img, foreignObject) {
-  border-radius: 0 !important;
-  -webkit-mask: none !important;
-  mask: none !important;
-  clip-path: none !important;
 }
 
 /* ---------- Coins carrés : liste unique (classes exactes = rapide) ---------- */
@@ -278,6 +183,155 @@
   clip-path: none !important;
 }
 
+/* ---------- Bulle de statut ---------- */
+#app-mount .outer_rmCN9_,
+#app-mount .outer_rmCN9_::before,
+#app-mount .outer_rmCN9_::after,
+#app-mount .outer_rmCN9_ .inner_rmCN9_,
+#app-mount .outer_rmCN9_ .inner_rmCN9_::before,
+#app-mount .outer_rmCN9_ .inner_rmCN9_::after {
+  background: var(--profile-status-bubble-background-color) !important;
+  color: var(--profile-status-bubble-text-color) !important;
+}
+
+#app-mount .outer_rmCN9_ .statusText_rmCN9_ {
+  color: var(--profile-status-bubble-text-color) !important;
+}
+
+#app-mount .outer_rmCN9_ {
+  outline: none !important;
+  border: 0 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+}
+
+#app-mount .outer_rmCN9_::before,
+#app-mount .outer_rmCN9_::after {
+  outline: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* hiver-felix-extras : ajoute / retire ces blocs un par un pour trouver celui qui fait laguer.
+   Chaque bloc est indépendant. */
+
+
+/* ================= BLOC 1 - bouton accueil Discord ================= */
+/* ---------- Bouton Discord (accueil) ---------- */
+#app-mount [data-list-item-id="guildsnav___home"] svg,
+#app-mount [data-list-item-id="guildsnav___home"] svg path {
+  color: var(--discord-logo-color) !important;
+  fill: var(--discord-logo-color) !important;
+}
+
+#app-mount [data-list-item-id="guildsnav___home"] [class*="childWrapper"] {
+  background-color: var(--discord-logo-background-color) !important;
+}
+
+#app-mount [data-list-item-id="guildsnav___home"]:hover > div,
+#app-mount [data-list-item-id="guildsnav___home"]:hover [class*="childWrapper"] {
+  background: var(--discord-logo-background-hover-color) !important;
+}
+
+/* ================= BLOC 2 - elements masques (decorations, nameplates, previews dossiers, pastille statut) ================= */
+/* ---------- Éléments masqués (une seule règle) ---------- */
+#app-mount :is(
+  .upperBadge_hqZPsU,
+  .wrapper__o8_Xq.overlay__o8_Xq,
+  [class*="avatarDecoration"],
+  [class*="profileEffect" i],
+  [class*="nameplate" i],
+  [class*="mobileIndicator"],
+  [class*="mobileIcon"],
+  [class*="folderPreview"]
+) {
+  display: none !important;
+}
+
+/* Pastille de statut dans les wrappers d'avatar */
+#app-mount .wrapper_XpIUHy :is(
+  [class*="status"]:not([class*="statusText"]):not([class*="statusMessage"]),
+  [class*="pointerEvents"],
+  .cursorDefault_XpIUHy,
+  .mask_XpIUHy circle,
+  .svg_XpIUHy circle
+) {
+  display: none !important;
+}
+
+/* ================= BLOC 3 - icones des serveurs ================= */
+/* ---------- Serveurs ---------- */
+#app-mount [class*="guilds"] svg:has(> foreignObject) > mask {
+  display: none !important;
+}
+
+#app-mount [class*="guilds"] svg > foreignObject {
+  border-radius: 0 !important;
+}
+
+/* ================= BLOC 4 - dossiers ================= */
+/* ---------- Dossiers ---------- */
+#app-mount :is(
+  [class*="folderIconWrapper"],
+  [class*="folderButton"],
+  [class*="expandedFolderBackground"],
+  [class*="folderGroupBackground"]
+) {
+  border-radius: 0 !important;
+}
+
+#app-mount :is([class*="folderIconWrapper"], [class*="folderButtonInner"]):hover {
+  background: var(--folder-hover-color) !important;
+}
+
+#app-mount :is([class*="folderButtonInner"], [data-dnd-name] [aria-expanded] foreignObject > div) {
+  position: relative;
+}
+
+#app-mount :is([class*="folderButtonInner"], [data-dnd-name] [aria-expanded] foreignObject > div)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 28px;
+  height: 28px;
+  margin: auto;
+  background-color: var(--folder-icon-color);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M10 4H2v16h20V6H12l-2-2z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M10 4H2v16h20V6H12l-2-2z'/%3E%3C/svg%3E") center / contain no-repeat;
+  pointer-events: none;
+}
+
+#app-mount :is([class*="folderButtonInner"], [data-dnd-name] [aria-expanded] foreignObject > div) > :is([class*="folderButtonContent"], [aria-hidden="true"]) {
+  visibility: hidden !important;
+}
+
+/* ================= BLOC 5 - zone de saisie + barre laterale carree ================= */
+#app-mount [class*="channelTextArea"] {
+  outline: 1px solid var(--chat-input-outline-color) !important;
+  outline-offset: -1px;
+  border-radius: 0 !important;
+}
+
+/* ---------- Barre latérale : coins carrés (seule règle large conservée) ---------- */
+#app-mount [class*="sidebar"] :is(a, button, [role="button"], [class*="interactive"]),
+#app-mount [class*="sidebar"] [class*="interactive"]::before,
+#app-mount [class*="sidebar"] [class*="interactive"]::after {
+  border-radius: 0 !important;
+}
+
+/* ================= BLOC 6 - avatars carres ================= */
+/* ---------- Avatars ---------- */
+#app-mount [class*="avatar" i] {
+  border-radius: 0 !important;
+}
+
+#app-mount [class*="avatar" i] :is(img, foreignObject) {
+  border-radius: 0 !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  clip-path: none !important;
+}
+
+/* ================= BLOC 7 - couleur du contour d'avatar selon statut (:has) + contours profil/popout ================= */
 /* ---------- Couleur du contour d'avatar selon le statut ----------
    (si ça lag encore, supprime ce bloc jusqu'à la fin des 5 règles :has) */
 .wrapper_XpIUHy:has(rect[mask*="online"], foreignObject[mask*="mobile"]) {
@@ -330,6 +384,7 @@
   outline-offset: calc(0px - var(--profile-avatar-outline-popout-inside-size)) !important;
 }
 
+/* ================= BLOC 8 - theme de profil (variables sur conteneurs) ================= */
 /* ---------- Thème de profil (remplace Nitro) ----------
    Les variables sont posées sur les conteneurs et héritées par les
    descendants : plus besoin de ":is(...) *" (très coûteux). */
@@ -355,6 +410,7 @@
   --header-secondary: var(--nitro-profile-text-color) !important;
 }
 
+/* ================= BLOC 9 - textes blancs du profil ================= */
 /* ---------- Textes blancs dans le panneau de profil ---------- */
 #app-mount :is([class*="user-profile"], [class*="userProfile"], [class*="profileModal"]) :is(
   .body-xs\/medium_RAOoio.defaultColor_HtJY5C,
@@ -381,6 +437,7 @@
   stroke: #ffffff !important;
 }
 
+/* ================= BLOC 10 - boutons d'action du profil ================= */
 /* ---------- Boutons d'action du profil ---------- */
 #app-mount :is([class*="user-profile"], [class*="userProfile"], [class*="profileModal"]) :is(
   .bannerButton_C4gRrZ,
@@ -408,32 +465,4 @@
 ):hover {
   background-color: var(--profile-action-button-hover-background-color) !important;
   color: var(--profile-action-button-hover-icon-color) !important;
-}
-
-/* ---------- Bulle de statut ---------- */
-#app-mount .outer_rmCN9_,
-#app-mount .outer_rmCN9_::before,
-#app-mount .outer_rmCN9_::after,
-#app-mount .outer_rmCN9_ .inner_rmCN9_,
-#app-mount .outer_rmCN9_ .inner_rmCN9_::before,
-#app-mount .outer_rmCN9_ .inner_rmCN9_::after {
-  background: var(--profile-status-bubble-background-color) !important;
-  color: var(--profile-status-bubble-text-color) !important;
-}
-
-#app-mount .outer_rmCN9_ .statusText_rmCN9_ {
-  color: var(--profile-status-bubble-text-color) !important;
-}
-
-#app-mount .outer_rmCN9_ {
-  outline: none !important;
-  border: 0 !important;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
-}
-
-#app-mount .outer_rmCN9_::before,
-#app-mount .outer_rmCN9_::after {
-  outline: none !important;
-  border: 0 !important;
-  box-shadow: none !important;
 }
